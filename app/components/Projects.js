@@ -16,6 +16,8 @@ const Projects = () => {
     setShowFullDescription(!showFullDescription);
   };
 
+  const ProjectLinks = ['https://github.com/pramodhugargol-0014/redux-to-do-client', "", "", "https://github.com/pramodhugargol-0014/WordWiz" ]
+  const DeployedLinks = ['https://redux-to-do-client.vercel.app/', "https://nyustudentrent.com", "https://nyustudentrent.com", 'https://word-wiz-cyan.vercel.app/']
   const projects = [
     {
       title: "Plan-O",
@@ -104,7 +106,7 @@ const Projects = () => {
             <div className="flex flex-col md:flex-row w-full">
               <div className="w-full md:w-1/2 mb-4 md:mb-0">
                 <div className="w-full h-auto md:h-64 rounded-lg overflow-hidden cursor-pointer">
-                  <Link href={project.liveDemoLink}>
+                  <Link href={DeployedLinks[index]}>
                     <Image
                       src={project.imageLink}
                       alt={project.title}
@@ -160,7 +162,7 @@ const Projects = () => {
                   <div className="flex justify-end space-x-4 mt-2">
                     {project.github && (
                       <a
-                        href={project.githubLink}
+                        href={ProjectLinks[index]}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-white hover:text-green-500 transition duration-300 ease-in-out"
@@ -169,7 +171,7 @@ const Projects = () => {
                       </a>
                     )}
                     <a
-                      href={project.liveDemoLink}
+                      href={DeployedLinks[index]}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-white hover:text-green-500 transition duration-300 ease-in-out"
